@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.jsonl
+*.csv
+*.tsv
+*.pdf
+*.xlsx
+*.lock
+reports/
